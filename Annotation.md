@@ -1,1 +1,1 @@
-Welcome to the FE-outlines wiki!
+JS types (typeofs, how values are passed, how to distinguish null from undefined)
