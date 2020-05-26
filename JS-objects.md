@@ -1,4 +1,6 @@
-* Build-in objects such as String, Number, Boolean, Object, Function, Array, Date, RegExp, Error;
+## Key concepts of objects:
+
+* {} is not only the one possible object. We can also have build-in objects such as String, Number, Boolean, Object, Function, Array, Date, RegExp, Error;
 * Property access `.` or `[]` - for computed property names
 * Keys are always strings, otherwise converted to strings `myObj[true]` will go for "true" key;
 * Function expressions inside objects (methods): `fn: function(){}` for ES5 and `fn(){}` for ES6+;
@@ -55,3 +57,31 @@ the existing values.
 
 Good article-summary about assign, create, keys, values, entries, freeze and seal
 [here](https://www.digitalocean.com/community/tutorials/how-to-use-object-methods-in-javascript).
+
+## Object prototypes
+
+When JS tries to find a property of an object, in the first place it checks the object.
+If there is no property, JS will go to check whether our object is somewhere in its prototype. An object itself doesn't have a prototype, but it has __proto__ property which is a link to prototype.
+
+JS goes up to look up for the property there.
+
+## Assigning prototype manually
+Object.create() - creates a new object, using an existing object as the prototype of the newly created object
+ 
+### An old option to set prototype with Object.setPrototypeOf
+
+```
+const animal = {
+    say: function() {
+         console.log(this.name, 'goes', this.voice);
+    }
+};
+
+const dog = {
+    name: 'Dog',
+    voice: 'woof'
+};
+Object.setPrototypeOf(dog, animal);
+
+dog.say();
+```
