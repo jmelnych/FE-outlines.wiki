@@ -1,3 +1,9 @@
+Basic OOP principles
+Encapsulation - private entity of the class, that should not be changed outside.
+Inheritance - an ability of a class/object to be based on another class/object. For code reuse.
+Polymorphism - a realization of a method by different implementations.
+Abstraction - separation concept from its instance? or realization.
+
 # Classes ES5 vs ES6
 
 | Animal 1     | Animal 2     | Animal 3     |
