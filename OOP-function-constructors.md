@@ -1,8 +1,8 @@
 ## Main players in object-oriented programming in JS
 
-* function which becomes a blue-print, a constructor (all functions have prototype)
-* created instances by that blueprint
-* shared methods are written on a function prototype
+* function which becomes a blue-print, a constructor
+* instances (created by blueprint)
+* function prototype (all functions have a prototype)
 * static props/methods
 
 ## Constructors return `this` unless told explicitly another
@@ -73,7 +73,33 @@ dog = new Animal('Dog', 'woof');
 dog.say();
 ```
 
-### Overwrite all prototypes:
+## Overwriting prototypes
+
+The prototype content is referenced by a link. Consider having a prop in prototype having one value and then changed to another vs rewriting the whole prototypal object.
+
+```
+function Cat(name, color) {
+  this.name = name;
+  this.color = color;
+}
+Cat.prototype.age = 3;
+
+var fluffy = new Cat("Fluffy", "White");
+var scratchy = new Cat("Scratchy", "Black");
+fluffy.age; //3
+scratchy.age; //3
+
+Cat.prototype = {age: 4}; 
+
+fluffy.age; // ? -> 3
+scratchy.age; // ? -> 3
+
+var muffin = new Cat("Muffin", "Brown");
+muffin.age; // ? -> 4
+```
+
+
+### Overwrite all prototypes
 ```
 const obj = Object.create(null);
 console.log(obj.toString());
