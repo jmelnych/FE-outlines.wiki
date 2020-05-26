@@ -1,4 +1,3 @@
-# CSS
 CSS describes how HTML elements are to be displayed on screen.
 
 ## Applying CSS styles
