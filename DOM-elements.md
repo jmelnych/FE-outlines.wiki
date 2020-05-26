@@ -114,3 +114,33 @@ font-size** through their browser settings. It’s rare that anyone would do tha
 
 More on when to better use `rem` and `em` for font-size, margin and padding 
 [here](https://zellwk.com/blog/rem-vs-em/).
+
+# Inputs
+
+`input type="text" name="name" value=""`
+
+## Types
+* radio
+* number
+* password
+* checkbox
+* color
+* date
+* month
+* time
+* week
+* email
+* file
+
+## Input restrictions
+* disabled
+* required
+* min
+* max
+* maxlength
+* size
+* value
+* pattern
+* readonly
+* step* 
+
