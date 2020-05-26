@@ -4,7 +4,7 @@ There are 7 types in JS
 |:----------:|:-------------:|:------:| 
 | |**Primitives — passed by value-copy**        |
 | null     |  "object" * |    `null === null` //true     |
-| undefined| "undefined" |  void - let create undefined from any other value  |
+| undefined| "undefined" |                            |
 | boolean  | "boolean"   |         |
 | number   |  "number"   |NaN, which is not a proper number, still type of number `NaN === NaN` //false     |
 | string   |  "string"   |   almost like an array, but not   |
@@ -13,7 +13,7 @@ There are 7 types in JS
 | object   | "object"   | |
 | |**Subtype of object**  
 | array   | "object"   | Array-like: DOM collections, arguments of a function; `arr.length = 0` - to empty array| 
-| function   | "object"   | func.length // 2 - number of parameters|
+| function   | "object"   | function func(a,b) -> func.length // 2 - number of parameters|
 
 
 ## How to distinguish null from undefined?
