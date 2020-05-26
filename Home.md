@@ -6,7 +6,7 @@ CSS
 1. [CSS selectors](https://github.com/jmelnich/FE-outlines/wiki/CSS-selectors) (type of selectors, regex in selectors)
 
 Browser
-1. [Browser Event loop](https://github.com/jmelnich/FE-outlines/wiki/Browser-event-loop)(what is the event loop, how setTimeout works)
+1. [Browser Event loop](https://github.com/jmelnich/FE-outlines/wiki/Browser-event-loop) (what is the event loop, how setTimeout works)
 1. [Browser Events](https://github.com/jmelnich/FE-outlines/wiki/Browser-events) (bubbling, capturing)
 1. [Browser Storage](https://github.com/jmelnich/FE-outlines/wiki/Browser-storage) (cookies, local storage, session storage)
 
@@ -22,10 +22,10 @@ JS
 1. [JS async]
 
 OOP
-1. [OOP basics](https://github.com/jmelnich/FE-outlines/wiki/OOP-basics)(principles, inheritance, polymorphism, mixins)
-1. [OOP constructors](https://github.com/jmelnich/FE-outlines/wiki/OOP-constructors)(constructors, instantiating without and with `new` keyword, prototype)
-1. [OOP inheritance](https://github.com/jmelnich/FE-outlines/wiki/OOP-inheritance)()
-1. [OOP syntax classes](https://github.com/jmelnich/FE-outlines/wiki/OOP-syntax-classes-(ES6))()
+1. [OOP basics](https://github.com/jmelnich/FE-outlines/wiki/OOP-basics) (principles, inheritance, polymorphism, mixins)
+1. [OOP constructors](https://github.com/jmelnich/FE-outlines/wiki/OOP-constructors) (constructors, instantiating without and with `new` keyword, prototype)
+1. [OOP inheritance](https://github.com/jmelnich/FE-outlines/wiki/OOP-inheritance) ()
+1. [OOP syntax classes](https://github.com/jmelnich/FE-outlines/wiki/OOP-syntax-classes-(ES6)) ()
 
 Patterns
 
