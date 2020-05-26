@@ -1,19 +1,3 @@
-# Objects
-
-## Main points to bear in mind
-* Creating object using literal notation vs constructor
-* Via Literal notation:
-```
-var str = "I am a string";
-typeof str; //"string";
-str instanceof String; //false
-```
-* Via Constructor:
-```
-var strObj = new String("I am a string");
-typeof strObj //"object";
-strObj instanceof String; //true
-```
 * Build-in objects such as String, Number, Boolean, Object, Function, Array, Date, RegExp, Error;
 * Property access `.` or `[]` - for computed property names
 * Keys are always strings, otherwise converted to strings `myObj[true]` will go for "true" key;
