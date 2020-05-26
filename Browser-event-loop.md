@@ -1,3 +1,35 @@
+# Event loops
+
+![event-loop](event_loop.png)
+
+[more from JS conf by Philip Roberts](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+
+setTimout(function, ms);
+
+What will be the result:
+
+```var person = {
+ name: 'name',
+ getName: function (v) {
+  console.log(this.name + v);
+ }
+}
+
+setTimeout (person.getName, 0);
+setTimeout (function () { return person.getName(1); }, 1); 
+setTimeout (person.getName(2), 5000); 
+setTimeout (() => person.getName(3), 6);
+```
+
+answer:
+```
+name2 (because it called imeddiately)
+nameundefined (0 seconds)
+name1 (1 mili second respectively)
+name3 (6 mili seconds)
+```
+
+
 # setTimeout
 
 The code below cover the concept of closure, reference and event loop.
