@@ -1,52 +1,5 @@
 
-When JS tries to find a property of an object, in the first place it checks the object.
-If there is no property, JS will go to check whether our object has a prototype. If it does,
-JS goes up to look up for the property.
-### Object.setPrototypeOf
-
-<pre>
-const animal = {
-    say: function() {
-         console.log(this.name, 'goes', this.voice);
-    }
-};
-
-const dog = {
-    name: 'Dog',
-    voice: 'woof'
-};
-Object.setPrototypeOf(dog, animal);
-
-const cat = {
-    name: 'Cat',
-    voice: 'meow'
-};
-Object.setPrototypeOf(cat, animal);
-
-dog.say();
-cat.say();
-</pre> 
-
-However, Object.setPrototypeOf is not the best practice.
-Instead, it's better to use Object.create()
-
-### Object.create
-
-<pre>
-const animal = {
-    say: function() {
-         console.log(this.name, 'goes', this.voice);
-    }
-};
-
-const dog = Object.create(animal);
-dog.name = 'Dog';
-dog.voice = 'woof';
-
-dog.say();
-</pre> 
-
-This what basically happens when we call `new` to create our instance.
+Object.create() is what basically happens when we call `new` to create our instance.
  
 
 ### Manually written Function-constructor (instead of new): Object.assign()
