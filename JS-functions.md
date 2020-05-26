@@ -16,3 +16,37 @@ Self-invoking function (even the name is present, it bound to its inner scope:
 `(function foo(){...})()`
 Anonymous functions:
 `setTimeout(function(){...}, 1000);`
+
+
+# Borrow methods
+Borrow methods from `array` method by using the following:
+ * `Array.prototype.methodName.call/apply(onWhat, arguments)
+ * `[].methodName.call/apply(onWhat, arguments)`
+
+```
+function sum() {
+	const reducer = (accumulator, currentValue) => accumulator + currentValue;
+	return Array.prototype.reduce.call(arguments, reducer, 0);
+}
+```
+console.log(sum(3, 4, 6)); //13
+console.log(sum(2, 5)); // 7
+console.log(sum(1, 1, 1, 1, 4)); // 8
+
+**Often you may notice the `slice` method is very popular.**
+```
+function fn() {
+ const arr = Array.prototype.slice.call(arguments); //get a shallow copy of our arguments to arr
+ arr.push('anything');
+}
+```
+ Why is it so?
+It is pure method of the array, given no arguments it creates a copy.
+
+
+##ES6 solution
+`Array.from()`
+
+That will convert arguments into proper array for further manipulations
+
+```const arr = Array.from(arguments)```
