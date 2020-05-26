@@ -28,10 +28,11 @@ function sum() {
 	const reducer = (accumulator, currentValue) => accumulator + currentValue;
 	return Array.prototype.reduce.call(arguments, reducer, 0);
 }
-```
+
 console.log(sum(3, 4, 6)); //13
 console.log(sum(2, 5)); // 7
 console.log(sum(1, 1, 1, 1, 4)); // 8
+```
 
 **Often you may notice the `slice` method is very popular.**
 ```
