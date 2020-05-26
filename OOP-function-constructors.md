@@ -1,6 +1,6 @@
 ## Main players in object-oriented programming in JS
 
-* function which becomes a blue-print, a constructor
+* function which becomes a blue-print, a constructor (can be created both via function declaration of function expression)
 * instances (created by blueprint)
 * function prototype (all functions have a prototype)
 * static props/methods
@@ -61,7 +61,7 @@ dog.say();
 ## Using `new` keyword
 
 ```
-function Animal(name, voice) {
+function Animal(name, voice) {   // == var Animal = function()...
     this.name = name;
     this.voice = voice;
  // no need to write return, it returns automatically
