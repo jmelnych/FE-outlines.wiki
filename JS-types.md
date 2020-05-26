@@ -20,3 +20,19 @@ There are 7 types in JS
 
 Check it for falseness and being an object
 `typeof maybeNull === "object" && ! maybeNull`
+
+
+## Creating variables using literal notation vs constructor
+
+* Via Literal notation:
+```
+var str = "I am a string";
+typeof str; //"string";
+str instanceof String; //false
+```
+* Via Constructor:
+```
+var strObj = new String("I am a string");
+typeof strObj //"object";
+strObj instanceof String; //true
+```
