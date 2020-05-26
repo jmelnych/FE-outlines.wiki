@@ -1,20 +1,4 @@
 
-## Classes ES5 vs ES6
-
-| Animal 1     | Animal 2     | Animal 3     |
-| ------------ |:------------:| ------------:|
-| name: Dog    | name: Cat    | name: Bird   |
-| voice: woof  | voice: meow  | voice: tweet |
-| say()        | say()        | say()        |
-
-
-No need to keep its own copy of say method, animals can share it.
-
-
-| Animal Prototype    |
-| ------------ |
-| say()        |
-
 When JS tries to find a property of an object, in the first place it checks the object.
 If there is no property, JS will go to check whether our object has a prototype. If it does,
 JS goes up to look up for the property.
