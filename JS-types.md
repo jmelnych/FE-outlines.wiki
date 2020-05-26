@@ -1,5 +1,4 @@
-# Types
-There are 7 types in JS: 
+There are 7 types in JS
 
 | TYPE     |   TYPEOF      |    OTHER INFO  |
 |:----------:|:-------------:|:------:| 
@@ -15,3 +14,9 @@ There are 7 types in JS:
 | |**Subtype of object**  
 | array   | "object"   | Array-like: DOM collections, arguments of a function; `arr.length = 0` - to empty array| 
 | function   | "object"   | func.length // 2 - number of parameters|
+
+
+## How to distinguish null from undefined?
+
+Check it for falseness and being an object
+`typeof maybeNull === "object" && ! maybeNull`
