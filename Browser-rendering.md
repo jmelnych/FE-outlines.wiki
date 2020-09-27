@@ -16,7 +16,9 @@ Therefore, for interaction with DOM, they used to put it at the end, before clos
 [read more here](https://flaviocopes.com/javascript-async-defer/)
 
 Parsing and rendering
+
 [read more here]https://hacks.mozilla.org/2017/09/building-the-dom-faster-speculative-parsing-async-defer-and-preload/
 
 Understanding async, defer
+
 [read more here]https://medium.com/@arpitjay099/understanding-async-defer-while-loading-javascript-files-in-html-3df218c7e857
