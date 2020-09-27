@@ -1,7 +1,7 @@
 DOM
 1. [Browser rendering](https://github.com/jmelnych/FE-outlines/wiki/Browser-rendering) (how browser parses and renders HTML, CSS and JS sources)
 1. [DOM elements](https://github.com/jmelnich/FE-outlines/wiki/DOM-elements) (inline and block elements, display and visibility, box model, z-index, units of measurement, inputs)
-1. [DOM optimization](https://github.com/jmelnich/FE-outlines/wiki/DOM-scripts) (how a page is parsed, async defer, critical rendering path)
+
 
 CSS
 1. [CSS selectors](https://github.com/jmelnich/FE-outlines/wiki/CSS-selectors) (type of selectors, regex in selectors)
