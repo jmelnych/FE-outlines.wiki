@@ -63,6 +63,7 @@ print: (delay=1000)=> {
 setTimeout(() => { console.log(this === window)
 }, delay) }
 tahoe.print()
-}```
+}
+```
 
-Why this is a window in setTimeout, whereas changing print to regular function fixes the issue?
+Why `this` is a `window` in setTimeout, whereas changing print to a regular function fixes the issue?
