@@ -1,5 +1,7 @@
+## Lexical environment
+The lexical environment is a mapping of Identifiers to specific variables/functions based upon the lexical nesting structure
 ## Scope
-* scope is a part of function lexical environment(defined by curly brackets {} of a function, not of a `if(){}` statement) that pertains to variable visibility
+* scope is a part of (function) lexical environment(defined by curly brackets {} of a function, not of a `if(){}` statement except for let/const) that pertains to variable visibility
 * if variables are not found in the current lexical environment, JS engine looks up in the outer environment (scope)
 * local variables with the same name as variables higher up the scope chain take precedence (shadowing)
 
