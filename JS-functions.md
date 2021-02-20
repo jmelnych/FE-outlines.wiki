@@ -50,6 +50,19 @@ It is pure method of the array, given no arguments it creates a copy.
 ##ES6 solution
 `Array.from()`
 
-That will convert arguments into proper array for further manipulations
+That will convert arguments into a proper array for further manipulations
 
 ```const arr = Array.from(arguments)```
+
+
+
+Why ?
+```var tahoe = {
+resorts: ["Kirkwood","Squaw","Alpine","Heavenly","Northstar"], 
+print: (delay=1000)=> {
+setTimeout(() => { console.log(this === window)
+}, delay) }
+tahoe.print()
+}```
+
+Why this is a window in setTimeout, whereas changing print to regular function fixes the issue?
