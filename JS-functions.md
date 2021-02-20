@@ -17,17 +17,6 @@ Self-invoking function (even the name is present, it bound to its inner scope:
 Anonymous functions:
 `setTimeout(function(){...}, 1000);`
 
-Why ?
-```var tahoe = {
-resorts: ["Kirkwood","Squaw","Alpine","Heavenly","Northstar"], 
-print: (delay=1000)=> {
-setTimeout(() => { console.log(this === window)
-}, delay) }
-tahoe.print()
-}```
-
-Why `this` is a window in setTimeout
-whereas changing print to regular function fixes the issue?
 
 
 
