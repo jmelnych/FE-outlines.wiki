@@ -5,6 +5,7 @@ DOM
 
 CSS
 1. [CSS selectors](https://github.com/jmelnich/FE-outlines/wiki/CSS-selectors) (type of selectors, regex in selectors)
+2. [Flex box](https://github.com/jmelnich/FE-outlines/wiki/flexbox-tricks)
 
 Browser
 1. [Browser Event loop](https://github.com/jmelnich/FE-outlines/wiki/Browser-event-loop) (what is the event loop, how setTimeout works)
